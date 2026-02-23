@@ -1,0 +1,19 @@
+sopra.auf/über.adverb.0.0.{}
+sotto.unter.adverb.0.0.{}
+dentro.in/drinnen.adverb.0.0.{}
+fuori.aus/draußen.adverb.0.0.{}
+davanti.vor.adverb.0.0.{}
+dietro.hinter.adverb.0.0.{}
+vicino.nah.adverb.0.0.{}
+lontano.weit weg.adverb.0.0.{}
+qui.hier.adverb.0.0.{}
+lì.dort.adverb.0.0.{}
+lassù.dort oben.adverb.0.0.{}
+quaggiù.hier unten.adverb.0.0.{}
+basso.unten.adverb.0.0.{}
+alto.oben.adverb.0.0.{}
+intorno.umher/herum.adverb.0.0.{}
+accanto.neben.adverb.0.0.{}
+altrove.woanders.adverb.0.0.{}
+oltre.jenseits.adverb.0.0.{}
+ovunque.überall.adverb.0.0.{}

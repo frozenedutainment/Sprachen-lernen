@@ -1,0 +1,20 @@
+Il ballo è sopra il tavolo.;Der Ball ist auf dem Tisch.;sopra;Adverbien des Ortes;1;0;0;{"context": "Haus"}
+Il pane è sotto il tavolo.;Das Brot ist unter dem Tisch.;sotto;Adverbien des Ortes;1;0;0;{"context": "Küche"}
+Il cane è dentro la casa.;Der Hund ist im Haus.;dentro;Adverbien des Ortes;1;0;0;{"context": "Haus"}
+Il papà è fuori.;Der Papa ist draußen.;fuori;Adverbien des Ortes;1;0;0;{"context": "Garten"}
+La mamma è davanti alla porta.;Die Mama ist vor der Tür.;davanti;Adverbien des Ortes;1;0;0;{"context": "Haus"}
+Il gatto è dietro la sedia.;Die Katze ist hinter dem Stuhl.;dietro;Adverbien des Ortes;1;0;0;{"context": "Zimmer"}
+Il parco è vicino.;Der Park ist nah.;vicino;Adverbien des Ortes;1;0;0;{"antonym": "lontano"}
+La scuola è lontano.;Die Schule ist weit weg.;lontano;Adverbien des Ortes;1;0;0;{"antonym": "vicino"}
+Io sono qui.;Ich bin hier.;qui;Adverbien des Ortes;1;0;0;{"synonym": "qua"}
+Il libro è lì.;Das Buch ist dort.;lì;Adverbien des Ortes;1;0;0;{"synonym": "là"}
+Il sole è lassù.;Die Sonne ist dort oben.;lassù;Adverbien des Ortes;2;0;0;{"direction": "up"}
+La palla è quaggiù.;Der Ball ist hier unten.;quaggiù;Adverbien des Ortes;2;0;0;{"direction": "down"}
+L'acqua è sopra.;Das Wasser ist oben.;sopra;Adverbien des Ortes;1;0;0;{"context": "Küche"}
+La borsa è in basso.;Die Tasche ist unten.;basso;Adverbien des Ortes;2;0;0;{"direction": "low"}
+Il nido è in alto.;Das Nest ist oben.;alto;Adverbien des Ortes;2;0;0;{"direction": "high"}
+Gira intorno alla casa.;Geh um das Haus herum.;intorno;Adverbien des Ortes;2;0;0;{"movement": "circle"}
+Lui è accanto a me.;Er ist neben mir.;accanto;Adverbien des Ortes;1;0;0;{"context": "Leute"}
+Il mio amico è altrove.;Mein Freund ist woanders.;altrove;Adverbien des Ortes;3;0;0;{"meaning": "elsewhere"}
+Oltre il muro c'è un cane.;Jenseits der Mauer ist ein Hund.;oltre;Adverbien des Ortes;3;0;0;{"context": "Garten"}
+I fiori sono ovunque.;Blumen sind überall.;ovunque;Adverbien des Ortes;2;0;0;{"meaning": "everywhere"}
